@@ -16,3 +16,4 @@ projects/
 Thumbs.db
 .vscode/
 .env
+*.tsbuildinfo
