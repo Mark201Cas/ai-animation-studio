@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dashboard/dist/
+
+# Studio data: films live outside git by default (large media)
+projects/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+*.tsbuildinfo
